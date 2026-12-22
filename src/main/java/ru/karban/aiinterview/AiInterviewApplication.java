@@ -9,5 +9,4 @@ public class AiInterviewApplication {
     public static void main(String[] args) {
         SpringApplication.run(AiInterviewApplication.class, args);
     }
-
 }
